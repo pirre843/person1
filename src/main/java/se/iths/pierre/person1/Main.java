@@ -78,7 +78,7 @@ public class Main {
                         IO.println();
                         IO.println(person);
                         //
-                        //   for loop hämtar alla personer
+                        //   for loop hämtar alla personer i databasen.
 
                     }
                 }
